@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:background="#E9D5FF">
+
+        <!-- Developer Details -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="👤 Developer Details"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:textColor="#6B21A8"
+            android:layout_marginBottom="15dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Name : ANIS AMIRA BINTI RUSMAN&#10;&#10;Student No : 2024342823&#10;&#10;Group : RCDCS2405A&#10;&#10;Programme Code : ICT602"
+            android:textSize="17sp"
+            android:textColor="#000000"
+            android:background="#B794F4"
+            android:padding="15dp"
+            android:layout_marginBottom="20dp"/>
+
+
+        <!-- Information -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ℹ  Information"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:textColor="#6B21A8"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="This application is developed to help users calculate gold zakat based on the type of gold selected, either kept or worn, according to Islamic rules and uruf values."
+            android:textColor="#000000"
+            android:textSize="16sp"
+            android:background="#B794F4"
+            android:padding="15dp"
+            android:layout_marginBottom="20dp"/>
+
+
+        <!-- Copyright -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="© Copyright"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:textColor="#6B21A8"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="© 2026 Zakat Gold Calculator.\nAll rights reserved."
+            android:textColor="#000000"
+            android:textSize="16sp"
+            android:background="#B794F4"
+            android:padding="15dp"
+            android:layout_marginBottom="20dp"/>
+
+
+        <!-- Github -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🌐 Website / GitHub"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:textColor="#6B21A8"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Click the button below to visit the GitHub repository."
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="15dp"/>
+
+        <Button
+            android:id="@+id/btnGithub"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Open GitHub"
+            android:backgroundTint="#7D5BA6"/>
+
+    </LinearLayout>
+
+</ScrollView>

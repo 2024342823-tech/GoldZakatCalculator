@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:background="#E9D5FF">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💡 Note: Keep gold uses 85g uruf.\nWear gold uses 200g uruf."
+            android:textColor="#444444"
+            android:textStyle="bold"
+            android:background="#FFFDE7"
+            android:padding="12dp"
+            android:layout_marginBottom="15dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Instruction: Enter all fields before calculation"
+            android:textColor="#FF0000"
+            android:layout_marginBottom="20dp"/>
+
+
+        <!-- 1 Gold Weight -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1. Gold Weight (grams)"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#6B21A8"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/editWeight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter gold weight"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="20dp"/>
+
+
+        <!-- 2 Type of Gold -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2. Type of Gold"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#6B21A8"
+            android:layout_marginBottom="10dp"/>
+
+
+        <RadioGroup
+            android:id="@+id/radioGoldType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+
+            <RadioButton
+                android:id="@+id/radioKeep"
+                android:layout_width="0dp"
+                android:layout_height="90dp"
+                android:layout_weight="1"
+                android:text="Keep Gold&#10;(Uruf: 85g)"
+                android:background="@drawable/radio_border"
+                android:layout_margin="6dp"
+                android:padding="10dp"
+                android:buttonTint="#7D5BA6"/>
+
+            <RadioButton
+                android:id="@+id/radioWear"
+                android:layout_width="0dp"
+                android:layout_height="90dp"
+                android:layout_weight="1"
+                android:text="Wear Gold&#10;(Uruf: 200g)"
+                android:background="@drawable/radio_border"
+                android:layout_margin="6dp"
+                android:padding="10dp"
+                android:buttonTint="#7D5BA6"/>
+
+        </RadioGroup>
+
+
+        <!-- 3 Gold Value -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="3. Gold Value per Gram (RM)"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#6B21A8"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/editValue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter gold value"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="25dp"/>
+
+
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calculate"
+            android:backgroundTint="#7D5BA6"/>
+
+
+        <Button
+            android:id="@+id/btnReset"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reset"
+            android:backgroundTint="#7D5BA6"
+            android:layout_marginTop="12dp"/>
+
+
+        <TextView
+            android:id="@+id/textResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Result"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:layout_marginTop="30dp"
+            android:paddingBottom="100dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
